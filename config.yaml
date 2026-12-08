@@ -1,0 +1,12 @@
+addons_dir: /Applications/World of Warcraft/_retail_/Interface/AddOns/
+addons:
+  - name: Bartender4
+    project_id: 13501
+  - name: Deadly Boss Mods (Core)
+    project_id: 3358
+  - name: Deadly Boss Mods (Dungeons)
+    project_id: 314994
+  - name: Titan Panel
+    project_id: 489
+  - name: Details! Damage Meter
+    project_id: 61284

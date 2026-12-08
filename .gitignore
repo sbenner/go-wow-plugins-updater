@@ -1,0 +1,7 @@
+/go-wow-plugins-updater
+/addons.lock.json
+/.wow-lock-*
+.env
+.idea/
+*.iml
+.DS_Store
